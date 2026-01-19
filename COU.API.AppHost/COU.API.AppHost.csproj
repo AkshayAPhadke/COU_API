@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.5.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>d2dfa23e-70e9-4cfb-9786-e07fd71ea1bb</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\COU.API\COU.API.csproj" />
+    <ProjectReference Include="..\Services\BillerAPI\BillerAPI\BillerAPI.csproj" />
+    <ProjectReference Include="..\Services\CommonAPI\CommonAPI\CommonAPI.csproj" />
+    <ProjectReference Include="..\Services\CustomAPI\CustomAPI\CustomAPI.csproj" />
+  </ItemGroup>
+
+</Project>

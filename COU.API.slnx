@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/ApiGateway/" />
+  <Folder Name="/Common/" />
+  <Folder Name="/Common/Common.Core/">
+    <Project Path="Common/Common.Core/COU.Common.Core/COU.Common.Core.csproj" Id="95ad3c11-6eee-4611-8645-6ad1be906eaf" />
+  </Folder>
+  <Folder Name="/Common/Helpers/" />
+  <Folder Name="/Common/Infrastructure/" />
+  <Folder Name="/Common/Utilities/" />
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/BillerAPI/">
+    <Project Path="Services/BillerAPI/BillerAPI/BillerAPI.csproj" />
+  </Folder>
+  <Folder Name="/Services/CommonAPI/">
+    <Project Path="Services/CommonAPI/CommonAPI/CommonAPI.csproj" />
+  </Folder>
+  <Folder Name="/Services/CustomAPI/">
+    <Project Path="Services/CustomAPI/CustomAPI/CustomAPI.csproj" />
+  </Folder>
+  <Project Path="COU.API.AppHost/COU.API.AppHost.csproj" />
+  <Project Path="COU.API.ServiceDefaults/COU.API.ServiceDefaults.csproj" />
+</Solution>
